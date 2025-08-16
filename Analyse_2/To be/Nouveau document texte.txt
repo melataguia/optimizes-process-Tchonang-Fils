@@ -1,0 +1,35 @@
+Processus : Répartition des patients aux infirmiers (Améliorations)
+
+Organisation
+
+ Infirmiers
+  - Activités :
+    - Analyse approfondie des besoins des patients
+    - Mise à jour régulière des compétences des infirmiers
+    - Préférences et disponibilités des infirmiers
+    - Communication et collaboration avec le personnel administratif
+
+ Personnel administratif
+  - Activités :
+    - Collecte et mise à jour des informations des patients
+    - Utilisation du système informatisé de gestion de la répartition
+    - Coordination des plannings et de la répartition
+
+Début du processus
+
+Analyse approfondie des besoins des patients
+
+Mise à jour régulière des compétences des infirmiers
+
+Attribution des patients
+  - Utilisation d'une passerelle exclusive basée sur les besoins des patients, les compétences des infirmiers, les disponibilités, etc.
+
+Coordination des plannings
+  - Utilisation du système informatisé de gestion de la répartition
+  - Prise en compte de la localisation géographique des infirmiers
+  - Communication et collaboration entre les infirmiers et le personnel administratif
+
+Suivi des métriques de performance
+  - Collecte des données sur le temps de réponse, l'équilibre de la charge de travail, la satisfaction des patients, etc.
+
+Fin du processus

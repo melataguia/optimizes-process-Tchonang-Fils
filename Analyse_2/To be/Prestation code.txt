@@ -1,0 +1,25 @@
+                   +-------------------------+
+                   | Évaluation des besoins  |
+                   |     des patients       |
+                   +-----------+-------------+
+                                |
+                                |
+                                v
+                   +-------------------------+
+                   | Planification des soins |
+                   |   et des traitements    |
+                   +-----------+-------------+
+                                |
+                                |
+                                v
+                   +-------------------------+
+                   | Prestation des soins    |
+                   |    et des traitements   |
+                   +-----------+-------------+
+                                |
+                                |
+                                v
+                   +-------------------------+
+                   | Suivi des soins et      |
+                   |    retour d'information |
+                   +-------------------------+
